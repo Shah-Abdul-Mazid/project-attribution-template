@@ -1,0 +1,9 @@
+/* TEAM */
+Author: Shah Abdul Mazid
+Portfolio: https://shahabdulmazidezan.me
+GitHub: https://github.com/Shah-Abdul-Mazid
+LinkedIn: https://linkedin.com/in/shahabdulmazid
+
+/* PROJECT */
+Project: {{PROJECT_NAME}}
+URL: {{SITE_URL}}
